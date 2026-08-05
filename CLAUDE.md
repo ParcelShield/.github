@@ -6,26 +6,26 @@
 
 ### Title Format
 ```
-type(PAR-XXXX): short description
+type(PROJ-1234): short description
 ```
 
 Valid types: `feat`, `fix`, `chore`, `docs`, `ci`, `refactor`, `test`
 
 Examples:
-- `feat(PAR-1234): add carrier rate limiting to gateway`
-- `fix(PAR-1100): resolve null reference in tracking lookup`
-- `chore(PAR-1050): upgrade SendGrid SDK to v4`
+- `feat(DEV-1234): add carrier rate limiting to gateway`
+- `fix(DEV-1100): resolve null reference in tracking lookup`
+- `chore(DBA-1050): upgrade database tooling`
 
 ### Branch Naming
-Use Linear's "Copy git branch name" format:
+Use a verified Jira issue key:
 ```
-username/par-XXXX-short-description
+username/proj-1234-short-description
 ```
 
 ### PR Description
 Use the org PR template (auto-populated). Always fill in:
 - Summary (what + why)
-- Linear ticket number
+- Jira issue key and link
 - Test plan
 
 ## Commit Standards

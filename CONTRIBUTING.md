@@ -5,15 +5,15 @@
 All pull request titles must follow this format:
 
 ```
-type(PAR-XXXX): short description
+type(PROJ-1234): short description
 ```
 
 **Examples:**
-- `feat(PAR-1234): add carrier rate limiting`
-- `fix(PAR-1100): resolve null ref in tracking lookup`
-- `chore(PAR-1050): upgrade SendGrid SDK to v4`
-- `ci(PAR-1300): add staging deploy step`
-- `docs(PAR-1400): update API onboarding guide`
+- `feat(DEV-1234): add carrier rate limiting`
+- `fix(DEV-1100): resolve null ref in tracking lookup`
+- `chore(DBA-1050): upgrade database tooling`
+- `ci(DEV-1300): add staging deploy step`
+- `docs(DEV-1400): update API onboarding guide`
 
 ### Valid Types
 
@@ -27,26 +27,26 @@ type(PAR-XXXX): short description
 | `refactor` | Code restructuring with no behavior change |
 | `test` | Adding or updating tests |
 
-### Linear Ticket Requirement
+### Jira Issue Requirement
 
-Every PR must reference a Linear ticket (`PAR-XXXX`). This is validated automatically by the `_linear-check.yml` shared workflow.
+Every PR must reference one verified Jira issue key such as `DEV-1234` or `DBA-1050`. Never convert a legacy `PAR-*` identifier into a Jira link unless that issue actually exists in Jira.
 
-**Exemptions:** Dependabot/Renovate PRs are auto-exempt. Emergency hotfixes can use `[skip-linear]` in the PR title (logged for audit).
+**Exemptions:** Dependabot/Renovate PRs are auto-exempt. Emergency hotfix exemptions must follow the current org ruleset and be logged for audit.
 
 ## Branch Naming
 
-Use Linear's **"Copy git branch name"** button on the issue, which generates:
+Start the branch name with the verified Jira key:
 
 ```
-username/par-XXXX-short-description
+username/proj-1234-short-description
 ```
 
 Or manually follow this pattern:
 
 ```
-feat/par-1234-add-rate-limiting
-fix/par-1100-null-ref-tracking
-chore/par-1050-upgrade-sendgrid
+feat/dev-1234-add-rate-limiting
+fix/dev-1100-null-ref-tracking
+chore/dba-1050-upgrade-database-tooling
 ```
 
 ## Pull Request Process

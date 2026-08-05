@@ -15,16 +15,16 @@
 - [ ] `test` — Adding or updating tests
 - [ ] Breaking change (existing functionality affected)
 
-## Linear Ticket
-<!-- Required. Link your Linear ticket below. -->
-PAR-
+## Jira Issue
+<!-- Required. Link one verified Jira issue below. -->
+[PROJ-1234](https://parcelshield.atlassian.net/browse/PROJ-1234)
 
 ## Test Plan
 <!-- How was this tested? What should reviewers verify? -->
 -
 
 ## Checklist
-- [ ] PR title follows format: `type(PAR-XXXX): short description`
+- [ ] PR title follows format: `type(PROJ-1234): short description`
 - [ ] Code follows project conventions
 - [ ] Tests pass locally
 - [ ] No secrets or credentials committed
